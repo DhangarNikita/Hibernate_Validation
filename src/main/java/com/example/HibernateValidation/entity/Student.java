@@ -22,13 +22,13 @@ public class Student {
     private int id;
 
     @NotEmpty
-    @Size(min = 3, message = "First name should be at least 3 character")
+    @Size(min = 3, max = 10, message = "First name should be at least 3 character and max 10 character")
     private String firstName;
 
     @NotEmpty
-    @Size(min = 3, message = "First name should be at least 3 character")
+    @Size(min = 3,max = 10, message = "First name should be at least 3 character and max 10 character")
     private String lastName;
 
-    @Email
+    @Email(message = "Email should be in proper formate")
     private String email;
 }
